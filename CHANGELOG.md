@@ -4,6 +4,14 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [2.1.35](https://github.com/bauer-group/CS-URLShortener/compare/v2.1.34...v2.1.35) (2026-12-20)
+
+### 🔧 Maintenance
+
+* **deps:** update base image shlink, postgres [skip ci] ([23d1933](https://github.com/bauer-group/CS-URLShortener/commit/23d193333dd0bee29c3846ac04a94872b5427f16))
+* update Dockerfile version to 2.1.34 ([8cef92f](https://github.com/bauer-group/CS-URLShortener/commit/8cef92f957d16af7ba80fd351bba2376f0b9881f))
+* update Dockerfile version to 2.1.34 ([73617da](https://github.com/bauer-group/CS-URLShortener/commit/73617da543672d577daf6bf115e94d0399e4c41d))
+
 ## [2.1.34](https://github.com/bauer-group/CS-URLShortener/compare/v2.1.33...v2.1.34) (2026-12-16)
 
 ### 🔧 Maintenance
